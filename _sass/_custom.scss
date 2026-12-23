@@ -77,6 +77,27 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Link buttons (arXiv, DOI, PDF): the theme only outlines them inside
+  // .publications, which the about page does not use
+  // ---------------------------------------------------------------------------
+  .links {
+    margin-top: 0.4rem;
+
+    a.btn {
+      margin: 0 0.4rem 0 0;
+      padding: 0.2rem 0.75rem;
+      color: var(--global-text-color);
+      border: 1px solid var(--global-text-color-light);
+      border-radius: 0.25rem;
+
+      &:hover {
+        color: var(--global-theme-color);
+        border-color: var(--global-theme-color);
+      }
+    }
+  }
+
+  // ---------------------------------------------------------------------------
   // Row layout: Consistent alignment
   // ---------------------------------------------------------------------------
   .row {
