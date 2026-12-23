@@ -6,4 +6,4 @@ cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF file
 github_username: yankee624
 linkedin_username: kichang-yang-b26655204
 scholar_userid: LrAIc9gAAAAJ
-rss_icon: false # hide RSS icon since no blog
+# rss_icon: true # leave commented out: any value shows the RSS icon, and there is no blog
